@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-image: url('https://images.pexels.com/photos/3184465/pexels-photo-3184465.jpeg'); /* Background image */
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+            color: #fff;
+        }
+        .overlay {
+            background-color: rgba(0, 0, 0, 0.6); /* Dark overlay for readability */
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 40px;
+        }
+        .contact-container {
+            max-width: 600px;
+            background: rgba(255, 255, 255, 0.1); /* Semi-transparent container */
+            padding: 40px;
+            border-radius: 15px;
+        }
+        .contact-container h1 {
+            text-align: center;
+            font-size: 36px;
+            margin-bottom: 30px;
+            color: #ffeb3b; /* Heading color */
+        }
+        .contact-container form {
+            display: flex;
+            flex-direction: column;
+        }
+        .contact-container input,
+        .contact-container textarea {
+            padding: 15px;
+            margin-bottom: 20px;
+            border: none;
+            border-radius: 8px;
+            font-size: 16px;
+        }
+        .contact-container input[type="submit"] {
+            background-color: #ffeb3b;
+            color: #000;
+            cursor: pointer;
+            font-weight: bold;
+            transition: background 0.3s;
+        }
+        .contact-container input[type="submit"]:hover {
+            background-color: #f1c40f;
+        }
+        .contact-container input::placeholder,
+        .contact-container textarea::placeholder {
+            color: #555;
+        }
+    </style>
+</head>
+<body>
+    <div class="overlay">
+        <div class="contact-container">
+            <h1>Contact Us</h1>
+            <form action="#" method="post">
+                <input type="text" name="name" placeholder="Your Name" required>
+                <input type="email" name="email" placeholder="Your Email" required>
+                <textarea name="message" rows="6" placeholder="Your Message" required></textarea>
+                <input type="submit" value="Send Message">
+            </form>
+        </div>
+    </div>
+</body>
+</html>
+
+
+
+    
+        
